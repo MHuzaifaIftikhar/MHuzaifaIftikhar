@@ -7,7 +7,12 @@
   </picture>
 </p>
 
-<p><img src="assets/typing-terminal.gif" width="100%" alt="Animated typing introducing my focus on evidence-grounded AI, RAG, LLMs, machine learning and computer vision"></p>
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/typing-terminal-violet.png">
+    <img src="assets/typing-terminal-violet.gif" width="100%" alt="Animated typing introducing my focus on evidence-grounded AI, RAG, LLMs, machine learning and computer vision">
+  </picture>
+</p>
 
 <p><a href="https://www.linkedin.com/in/muhammad-huzaifa-iftikhar-608602197/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-1d4ed8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
 <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Explore_my_work-21262d?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
@@ -102,7 +107,7 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 <summary><strong>Explore my GitHub language breakdown</strong></summary>
 
 <div align="center">
-  <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHuzaifaIftikhar&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8bd5ff&amp;text_color=c9d9eb&amp;langs_count=6&amp;disable_animations=true" width="440" alt="Live breakdown of programming languages in my public GitHub repositories"></a>
+  <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHuzaifaIftikhar&amp;layout=compact&amp;bg_color=35%2C171033%2C0C1530&amp;title_color=C4B5FD&amp;text_color=DDE4F7&amp;border_color=4A3A79&amp;border_radius=10&amp;langs_count=6&amp;disable_animations=true" width="440" alt="Live breakdown of programming languages in my public GitHub repositories"></a>
 </div>
 
 </details>
@@ -111,8 +116,8 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 
 <div align="center">
 
-<a href="https://github.com/MHuzaifaIftikhar"><img src="https://github-readme-stats.vercel.app/api?username=MHuzaifaIftikhar&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8bd5ff&amp;icon_color=36d6c7&amp;text_color=c9d9eb&amp;rank_icon=github" width="49%" alt="Huzaifa's live GitHub statistics"></a>
-<a href="https://github.com/MHuzaifaIftikhar"><img src="https://streak-stats.demolab.com?user=MHuzaifaIftikhar&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=36D6C7&amp;fire=8BD5FF&amp;currStreakLabel=8BD5FF" width="49%" alt="Huzaifa's live contribution streak"></a>
+<a href="https://github.com/MHuzaifaIftikhar"><img src="https://github-readme-stats.vercel.app/api?username=MHuzaifaIftikhar&amp;show_icons=true&amp;bg_color=35%2C171033%2C0C1530&amp;title_color=C4B5FD&amp;text_color=DDE4F7&amp;border_color=4A3A79&amp;border_radius=10&amp;icon_color=60A5FA&amp;ring_color=A78BFA&amp;rank_icon=github" width="49%" alt="Huzaifa's live GitHub statistics"></a>
+<a href="https://github.com/MHuzaifaIftikhar"><img src="https://streak-stats.demolab.com?user=MHuzaifaIftikhar&amp;theme=github-dark-blue&amp;background=35%2C171033%2C0C1530&amp;border=4A3A79&amp;border_radius=10&amp;stroke=4A3A79&amp;ring=A78BFA&amp;fire=60A5FA&amp;currStreakNum=E8E6FF&amp;currStreakLabel=C4B5FD&amp;sideNums=93C5FD&amp;sideLabels=DDE4F7&amp;dates=ADB5D7&amp;card_width=467" width="49%" alt="Huzaifa's live contribution streak"></a>
 
 </div>
 
@@ -120,9 +125,9 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-light.svg">
-    <img src="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg" width="100%" alt="Animated snake eating my actual GitHub contribution grid">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg?palette=violet-blue">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-light.svg?palette=violet-blue">
+    <img src="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg?palette=violet-blue" width="100%" alt="Animated snake eating my actual GitHub contribution grid">
   </picture>
   <br>
   <sub>Automatically regenerated every day · <a href="https://github.com/MHuzaifaIftikhar/MHuzaifaIftikhar/actions/workflows/contribution-snake.yml">View workflow</a></sub>
