@@ -48,9 +48,7 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
     </td>
     <td width="50%" valign="top">
       <h3>🤟 <a href="https://github.com/MHuzaifaIftikhar/ML-CCP">Real-time ASL translator</a></h3>
-      <p><a href="https://drive.google.com/file/d/1OSQXXjskvFi6dWXdyJa0LJA8ed4_XVx5/view?usp=sharing"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/asl-demo-poster.png"><img src="assets/asl-demo.gif" width="100%" alt="ASL translator webcam demo showing hand landmarks and a live letter prediction"></picture></a></p>
       <p>Recognizes all 26 ASL letters, with temporal smoothing and offline text-to-speech. The tuned SVM reached <strong>99.78% accuracy on 2,224 held-out frames</strong>.</p>
-      <p><a href="https://drive.google.com/file/d/1OSQXXjskvFi6dWXdyJa0LJA8ed4_XVx5/view?usp=sharing">Watch the full demo</a></p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>scikit-learn</code></p>
     </td>
   </tr>
