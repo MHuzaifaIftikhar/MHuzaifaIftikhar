@@ -1,9 +1,23 @@
 <div align="center">
 
-<p><img src="assets/profile-header.png" alt="Muhammad Huzaifa Iftikhar — AI engineer in Karachi, Pakistan" width="100%"></p>
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header.png">
+    <img src="assets/profile-header-animated.gif" alt="Muhammad Huzaifa Iftikhar — AI engineer in Karachi, Pakistan" width="100%">
+  </picture>
+</p>
+
+<p><img src="assets/typing-terminal.gif" width="100%" alt="Animated typing introducing my focus on evidence-grounded AI, RAG, LLMs, machine learning and computer vision"></p>
 
 <p><a href="https://www.linkedin.com/in/muhammad-huzaifa-iftikhar-608602197/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-1d4ed8?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
 <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img alt="GitHub repositories" src="https://img.shields.io/badge/GitHub-Explore_my_work-21262d?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a></p>
+
+<p>
+  <a href="#-selected-projects"><b>Projects</b></a> ·
+  <a href="#tech-stack"><b>Tech Stack</b></a> ·
+  <a href="#-github-activity"><b>Activity</b></a> ·
+  <a href="#-contribution-snake"><b>Contribution Snake</b></a>
+</p>
 
 </div>
 
@@ -39,7 +53,7 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
       <p><code>LangChain</code> <code>Gemini</code> <code>ChromaDB</code> <code>PostgreSQL</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🛍️ SellerOS</h3>
+      <h3>🛍️ <a href="https://github.com/Wanoleo/SellerOS">SellerOS</a></h3>
       <p>AI-assisted commerce platform that helps small sellers manage orders, investigate payment claims, and flag reused receipts.</p>
       <p><code>FastAPI</code> <code>React Native</code> <code>Firebase</code> <code>Vertex AI</code></p>
     </td>
@@ -55,7 +69,7 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 
 </details>
 
-## 🛠️ Tech stack
+## Tech stack
 
 <table>
   <tr>
@@ -84,13 +98,34 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
   </tr>
 </table>
 
+<details>
+<summary><strong>Explore my GitHub language breakdown</strong></summary>
+
+<div align="center">
+  <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHuzaifaIftikhar&amp;layout=compact&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8bd5ff&amp;text_color=c9d9eb&amp;langs_count=6&amp;disable_animations=true" width="440" alt="Live breakdown of programming languages in my public GitHub repositories"></a>
+</div>
+
+</details>
+
 ## 📈 GitHub activity
 
 <div align="center">
 
-<a href="https://github.com/MHuzaifaIftikhar"><img src="https://github-readme-stats.vercel.app/api?username=MHuzaifaIftikhar&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8bd5ff&amp;icon_color=36d6c7&amp;text_color=c9d9eb&amp;rank_icon=github&amp;disable_animations=true" width="49%" alt="Huzaifa's live GitHub statistics"></a>
-<a href="https://github.com/MHuzaifaIftikhar"><img src="https://streak-stats.demolab.com?user=MHuzaifaIftikhar&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=36D6C7&amp;fire=8BD5FF&amp;currStreakLabel=8BD5FF&amp;disable_animations=true" width="49%" alt="Huzaifa's live contribution streak"></a>
+<a href="https://github.com/MHuzaifaIftikhar"><img src="https://github-readme-stats.vercel.app/api?username=MHuzaifaIftikhar&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=8bd5ff&amp;icon_color=36d6c7&amp;text_color=c9d9eb&amp;rank_icon=github" width="49%" alt="Huzaifa's live GitHub statistics"></a>
+<a href="https://github.com/MHuzaifaIftikhar"><img src="https://streak-stats.demolab.com?user=MHuzaifaIftikhar&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0D1117&amp;ring=36D6C7&amp;fire=8BD5FF&amp;currStreakLabel=8BD5FF" width="49%" alt="Huzaifa's live contribution streak"></a>
 
+</div>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-light.svg">
+    <img src="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg" width="100%" alt="Animated snake eating my actual GitHub contribution grid">
+  </picture>
+  <br>
+  <sub>Automatically regenerated every day · <a href="https://github.com/MHuzaifaIftikhar/MHuzaifaIftikhar/actions/workflows/contribution-snake.yml">View workflow</a></sub>
 </div>
 
 ---
