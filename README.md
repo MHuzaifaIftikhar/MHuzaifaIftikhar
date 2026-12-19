@@ -42,12 +42,15 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/MHuzaifaIftikhar/ReForge-AI-Software-Recovery-Evolution-Engine">ReForge</a></h3>
+      <p><a href="assets/reforge-knowledge-graph.png"><img src="assets/reforge-knowledge-graph.png" width="100%" alt="ReForge knowledge graph of the legacy-shop demo, showing services, routes, dependencies, and business rules"></a></p>
       <p>AI-powered software recovery and modernization using AST analysis, knowledge graphs, impact simulation, and human-in-the-loop verification.</p>
       <p><code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>IBM watsonx</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤟 <a href="https://github.com/MHuzaifaIftikhar/ML-CCP">Real-time ASL translator</a></h3>
-      <p>Recognizes all 26 ASL letters, with temporal smoothing and offline text-to-speech. Tuned SVM achieved <strong>99.78% test accuracy</strong> on our 11,120-sample dataset.</p>
+      <p><a href="https://drive.google.com/file/d/1OSQXXjskvFi6dWXdyJa0LJA8ed4_XVx5/view?usp=sharing"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/asl-demo-poster.png"><img src="assets/asl-demo.gif" width="100%" alt="ASL translator webcam demo showing hand landmarks and a live letter prediction"></picture></a></p>
+      <p>Recognizes all 26 ASL letters, with temporal smoothing and offline text-to-speech. The tuned SVM reached <strong>99.78% accuracy on 2,224 held-out frames</strong>.</p>
+      <p><a href="https://drive.google.com/file/d/1OSQXXjskvFi6dWXdyJa0LJA8ed4_XVx5/view?usp=sharing">Watch the full demo</a></p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>scikit-learn</code></p>
     </td>
   </tr>
@@ -60,6 +63,7 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
     <td width="50%" valign="top">
       <h3>🛍️ <a href="https://github.com/Wanoleo/SellerOS">SellerOS</a></h3>
       <p>AI-assisted commerce platform that helps small sellers manage orders, investigate payment claims, and flag reused receipts.</p>
+      <p><strong>My role:</strong> I built backend features and payment-verification safeguards, integrated APIs, and handled testing and deployment.</p>
       <p><code>FastAPI</code> <code>React Native</code> <code>Firebase</code> <code>Vertex AI</code></p>
     </td>
   </tr>
@@ -103,16 +107,10 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
   </tr>
 </table>
 
-<details>
-<summary><strong>Explore my GitHub language breakdown</strong></summary>
-
-<div align="center">
-  <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHuzaifaIftikhar&amp;layout=compact&amp;bg_color=35%2C171033%2C0C1530&amp;title_color=C4B5FD&amp;text_color=DDE4F7&amp;border_color=4A3A79&amp;border_radius=10&amp;langs_count=6&amp;disable_animations=true" width="440" alt="Live breakdown of programming languages in my public GitHub repositories"></a>
-</div>
-
-</details>
-
 ## 📈 GitHub activity
+
+<details>
+<summary><strong>View GitHub stats, streak, and languages</strong></summary>
 
 <div align="center">
 
@@ -120,6 +118,12 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 <a href="https://github.com/MHuzaifaIftikhar"><img src="https://streak-stats.demolab.com?user=MHuzaifaIftikhar&amp;theme=github-dark-blue&amp;background=35%2C171033%2C0C1530&amp;border=4A3A79&amp;border_radius=10&amp;stroke=4A3A79&amp;ring=A78BFA&amp;fire=60A5FA&amp;currStreakNum=E8E6FF&amp;currStreakLabel=C4B5FD&amp;sideNums=93C5FD&amp;sideLabels=DDE4F7&amp;dates=ADB5D7&amp;card_width=467" width="49%" alt="Huzaifa's live contribution streak"></a>
 
 </div>
+
+<div align="center">
+  <a href="https://github.com/MHuzaifaIftikhar?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHuzaifaIftikhar&amp;layout=compact&amp;bg_color=35%2C171033%2C0C1530&amp;title_color=C4B5FD&amp;text_color=DDE4F7&amp;border_color=4A3A79&amp;border_radius=10&amp;langs_count=6&amp;disable_animations=true" width="440" alt="Live breakdown of programming languages in my public GitHub repositories"></a>
+</div>
+
+</details>
 
 ## 🐍 Contribution snake
 
