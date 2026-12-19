@@ -25,8 +25,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-light.svg?palette=github-light&color_snake=#0891b2&color_dots=#e2e8f0,#99f6e4,#2dd4bf,#0d9488,#075985
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#7dd3fc&color_dots=#161b22,#14546a,#0e7490,#14b8a6,#5eead4
+            dist/github-snake-light.svg?palette=github-light&color_snake=#4338ca&color_dots=#ede9fe,#c7d2fe,#a78bfa,#7c3aed,#2563eb
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#c4b5fd&color_dots=#17172b,#312e81,#7c3aed,#6366f1,#60a5fa
 
       - name: Publish generated files
         uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4.2.0
