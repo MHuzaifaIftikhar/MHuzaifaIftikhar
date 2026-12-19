@@ -125,9 +125,9 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg?palette=violet-blue">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-light.svg?palette=violet-blue">
-    <img src="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/output/github-snake-dark.svg?palette=violet-blue" width="100%" alt="Animated snake eating my actual GitHub contribution grid">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/refs/heads/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/refs/heads/output/github-snake-light.svg">
+    <img src="https://raw.githubusercontent.com/MHuzaifaIftikhar/MHuzaifaIftikhar/refs/heads/output/github-snake-dark.svg" width="100%" alt="Animated snake eating my actual GitHub contribution grid">
   </picture>
   <br>
   <sub>Automatically regenerated every day · <a href="https://github.com/MHuzaifaIftikhar/MHuzaifaIftikhar/actions/workflows/contribution-snake.yml">View workflow</a></sub>
