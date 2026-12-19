@@ -2,8 +2,8 @@
 
 <p>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header.png">
-    <img src="assets/profile-header-animated.gif" alt="Muhammad Huzaifa Iftikhar — AI engineer in Karachi, Pakistan" width="100%">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-header-wave.png">
+    <img src="assets/profile-header-wave.webp" alt="Muhammad Huzaifa Iftikhar — AI engineer, RAG and LLM systems, machine learning" width="100%">
   </picture>
 </p>
 
