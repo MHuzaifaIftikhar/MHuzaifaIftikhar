@@ -42,13 +42,11 @@ I'm especially interested in **evidence-grounded AI** and how well recognition m
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 <a href="https://github.com/MHuzaifaIftikhar/ReForge-AI-Software-Recovery-Evolution-Engine">ReForge</a></h3>
-      <p><a href="assets/reforge-knowledge-graph.png"><img src="assets/reforge-knowledge-graph.png" width="100%" alt="ReForge knowledge graph of the legacy-shop demo, showing services, routes, dependencies, and business rules"></a></p>
       <p>AI-powered software recovery and modernization using AST analysis, knowledge graphs, impact simulation, and human-in-the-loop verification.</p>
       <p><code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>IBM watsonx</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤟 <a href="https://github.com/MHuzaifaIftikhar/ML-CCP">Real-time ASL translator</a></h3>
-      <p><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/asl-hand-demo-poster.png"><img src="assets/asl-hand-demo.gif" width="100%" alt="Cropped ASL translator demo showing hand landmarks beside the app's live letter prediction"></picture></p>
       <p>Recognizes all 26 ASL letters, with temporal smoothing and offline text-to-speech. The tuned SVM reached <strong>99.78% accuracy on 2,224 held-out frames</strong>.</p>
       <p><code>Python</code> <code>OpenCV</code> <code>MediaPipe</code> <code>scikit-learn</code></p>
     </td>
